@@ -10,6 +10,8 @@
 - Wikipedia
    - [Сущность (информатика)](https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C_(%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0))
    - [Associative entity](https://en.wikipedia.org/wiki/Associative_entity)
+- hexlet.io / [Курс JS: Предметно-ориентированное проектирование](https://ru.hexlet.io/courses/js-ddd)
+   - [Сущности и связи](https://ru.hexlet.io/courses/js-ddd/lessons/entity-relation/theory_unit)
 
 # DFD
 
